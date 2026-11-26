@@ -12,6 +12,7 @@ Memória da produção e do ecossistema comercial de Roberto Cecato (fotógrafo,
 | 05-instagram | Desempenho, melhores posts e teste em andamento |
 | 06-relatorio-antigravity-youtube | Radiografia do YouTube feita pelo Antigravity (texto integral) |
 | 08-vimeo-catalogo | Lista dos 340 vídeos do Vimeo, por pasta (título, duração, privacidade) |
+| 09-mentoria-arcane-e-retratos | O que há na mentoria Arcane (métodos, squads, replays) e o projeto de retratos |
 
 Dados em planilha: https://claude.ai/artifact/LFePhNz8AL2wQBYeHecSye (aba "Vimeo" com tamanho e data).
 

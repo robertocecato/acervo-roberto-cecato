@@ -1,6 +1,6 @@
 # Vimeo — inventário da biblioteca
 
-Fonte: biblioteca Vimeo de Roberto Cecato, lida em 26/11/2026. Lista completa (pasta, título, duração, privacidade, tamanho, data) na planilha "Roberto Cecato — Produtos, vendas e plataformas", aba "Vimeo". **340 vídeos lidos.**
+Fonte: biblioteca Vimeo de Roberto Cecato, lida em 26/11/2026. Lista por pasta em 08-vimeo-catalogo.md; lista completa (pasta, título, duração, privacidade, tamanho, data) na planilha "Roberto Cecato — Produtos, vendas e plataformas", aba "Vimeo". **340 vídeos lidos.**
 
 ## Estrutura
 | Pasta | Vídeos |

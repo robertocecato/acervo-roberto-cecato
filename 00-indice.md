@@ -11,7 +11,8 @@ Memória da produção e do ecossistema comercial de Roberto Cecato (fotógrafo,
 | 04-vimeo | Estrutura e contagem da biblioteca de vídeos |
 | 05-instagram | Desempenho, melhores posts e teste em andamento |
 | 06-relatorio-antigravity-youtube | Radiografia do YouTube feita pelo Antigravity (texto integral) |
+| 08-vimeo-catalogo | Lista dos 340 vídeos do Vimeo, por pasta (título, duração, privacidade) |
 
-Dados em planilha: https://claude.ai/artifact/LFePhNz8AL2wQBYeHecSye (inclui a lista completa de 340 vídeos do Vimeo).
+Dados em planilha: https://claude.ai/artifact/LFePhNz8AL2wQBYeHecSye (aba "Vimeo" com tamanho e data).
 
 Os documentos ficam em três lugares, com o mesmo conteúdo: Projeto "Roberto — Perfil Profissional" (Claude), Google Drive (Roberto Cecato Academy › Acervo Roberto Cecato) e GitHub (repositório privado acervo-roberto-cecato).

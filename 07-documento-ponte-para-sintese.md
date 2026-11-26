@@ -55,7 +55,13 @@ Ver 02, 03, 04 e 05.
 4. Que caminho leva a R$ 30–50 mil por mês, combinando mentorias em grupo (2 individuais + 6 quinzenais, 3 meses) e produtos de menor ticket?
 5. Como usar o método da mentoria do Euriler (Marketing e Vendas) sobre isso?
 
-## 7. Onde estão os dados
+## 7. Como usar este pacote (para gastar poucos tokens)
+- Este documento já traz o essencial; comece a síntese por ele.
+- Só abra os outros quando precisar de detalhe: 01-eduzz (vendas por produto), 03-youtube (diagnóstico), 05-instagram (posts), 04-vimeo (estrutura).
+- 06-relatorio-antigravity-youtube é longo (~28 KB); leia só se precisar do plano de 90 dias ou do checklist de higiene do canal.
+- 08-vimeo-catalogo (340 vídeos, ~16 KB) é fonte de consulta: não precisa ser lido por inteiro; buscar por tema ou pasta. Fica no Drive e no GitHub, fora do Projeto, para não pesar no contexto.
+
+## 8. Onde estão os dados
 - Planilha: https://claude.ai/artifact/LFePhNz8AL2wQBYeHecSye (abas Produtos, Vendas 2025-2026, Plataformas, Vendas diretas, Cursos fora da Eduzz, Eduzz por ano/produto/família, YouTube público/resumo, Vimeo).
 - Instagram: documento https://claude.ai/artifact/WqnqcTiXYU537mBj6WgFpV e planilha https://claude.ai/artifact/6a2T1NkvBApyE3QtrxNDVn.
 - Radiografia do YouTube (Antigravity): 06-relatorio-antigravity-youtube.md.

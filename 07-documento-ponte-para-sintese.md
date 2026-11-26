@@ -41,7 +41,7 @@ Ver 02, 03, 04 e 05.
 
 ### Mentoria Arcane e retratos (resumo; detalhe em 09-mentoria-arcane-e-retratos)
 - Mentoria Arcane: três rotas de venda (Sessão Estratégica por call, R$ 5–80 mil; Lançamento Pago com workshop de R$ 27–67 + pitch; Low Ticket de R$ 67), com a recomendação de escolher uma. Squads prontos no Auroq (funil, conteúdo, anúncios, posicionamento, Mentoring Creator, Course Creator). 36 replays e 41 aulas só em vídeo, sem transcrição: o conteúdo das aulas não foi lido.
-- Retratos: @robertocecato.retratos (8 posts, 87 seguidores, último post 21/08/2026) e robertocecato.com/retratos, com três pacotes (1 h, 2 h, 3 h) e preços não publicados. Roberto vê nos retratos uma fonte de renda que use sua autoridade, consuma menos tempo e aproveite melhor o estúdio; hoje fotografa menos. A síntese deve considerar os dois campos (ensino e retratos).
+- Retratos: @robertocecato.retratos (8 posts, 87 seguidores, último post 21/08/2026) e robertocecato.com/retratos, com três pacotes (1 h, 2 h, 3 h) e preços não publicados; Roberto trouxe uma referência de preço de outro fotógrafo (R$ 3.250 a R$ 10.800 por 5 a 20 fotos finalizadas; detalhe no doc 09, seção 4.1) e diz que falta construir a estrutura de venda, a apresentação, a captação e a divulgação. Roberto vê nos retratos uma fonte de renda que use sua autoridade, consuma menos tempo e aproveite melhor o estúdio; hoje fotografa menos. A síntese deve considerar os dois campos (ensino e retratos).
 
 ## 5. Lacunas e cuidados
 - Origem das vendas desconhecida (UTM vazio): não se sabe qual canal vendeu.

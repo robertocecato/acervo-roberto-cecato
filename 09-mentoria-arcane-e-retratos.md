@@ -53,7 +53,24 @@ App que roda com a assinatura de IA que Roberto já tem (Claude ou ChatGPT). Cam
 - Página **robertocecato.com/retratos** (Wix): "Sua fotografia é a primeira impressão que você deixa". Público: quem lidera, decide, representa e cria (saúde, arquitetura, dirigentes, profissionais liberais) e quem quer guardar um momento (gravidez, aniversário, formatura). Retratados com nome e profissão: Lara Akel, Janaína Vidal (dermatologista), Marcon Censoni (gastrocirurgião), Mari Righez (fotógrafa), Roberto Gervitz (cineasta); depoimentos de Marcon Censoni e Paulo Francisco Cesar (cirurgião-dentista).
 - Pacotes na página, **sem preço publicado**: Sessão essencial (1 h, 2 looks, 10 imagens), Sessão autoral (2 h, 3 looks, 15 imagens), Sessão memória (3 h, 3 looks, 20 imagens + registro em filme preto e branco, com negativos e ampliações), Equipes e Empresas (sob medida). Contato: WhatsApp e contato@robertocecato.com.
 - Estúdio: luz natural, estacionamento, ar-condicionado, privacidade. A locação do Studio Imaginar é negócio complementar (doc de perfil, seção 4).
+- Roberto precisa construir a parte comercial dos retratos: estrutura de venda, apresentação da oferta, captação e divulgação (ver 4.1).
 - Sem dados ainda de vendas de retratos, de visitas à página ou de origem dos contatos.
+
+### 4.1 Referência de preço e estrutura de oferta (trazida por Roberto em 26/11/2026)
+Roberto diz que está fora desse mercado há tempo, que há fotógrafos de bom nível atuando, e que montou uma primeira ideia de preço a partir de outro fotógrafo conhecido, do Rio de Janeiro, que fotografa muitas pessoas famosas. Reconhece que lhe falta o lado comercial: a estrutura da venda, a apresentação da oferta, a captação de clientes e a divulgação. Se os retratos entrarem na síntese, isso precisa ser construído.
+
+Referência: página "Ensaio de retrato individual — valores e como funciona", de Marcus Steinmeyer (2026), enviada em PDF.
+- Preço por **número de fotos finalizadas**, à vista: 5 fotos R$ 3.250; 10 fotos R$ 6.000; 15 fotos R$ 8.700; 20 fotos R$ 10.800.
+- Todas as opções incluem preparação de referências (moodboard), direção, assistente e tratamento das imagens escolhidas. Maquiagem, cabelo, styling, figurino e cenografia são à parte.
+- Foto adicional: R$ 550 até completar 20; a partir da 21ª, R$ 500. Se a soma alcança uma opção maior da tabela, vale a opção maior.
+- Local: residência, escritório ou outra locação; estúdio sob consulta. Duração definida pela quantidade de fotos e pela produção.
+- Seleção em galeria até 3 dias úteis após o ensaio; entrega tratada em 3 a 7 dias úteis, em alta resolução e versão para internet. Arquivos sem tratamento não entram.
+- Reserva: sinal de 50% (mínimo R$ 2.000); saldo até o dia do ensaio; parcelamento em até 10x por link. Cancelamento com 72 h ou mais: sem multa sobre o sinal; com menos de 72 h: multa de R$ 2.000.
+- Contato por WhatsApp para consultar datas.
+
+Contraste de estrutura: a página de Roberto vende por **tempo de sessão** (1, 2 e 3 h, com 10, 15 e 20 imagens) e não mostra preço.
+
+Carrossel de marketing enviado por Roberto (autor não indicado; slide 4 de 10), "Passo 1 — Monte 4 pacotes", em que cada pacote tem uma função psicológica: **Ancoragem** (preço elevado, muitas entregas; faz o próximo parecer barato); **Ideal** (o que se quer vender, ótima entrega, preço justo); **Mau negócio** (poucas entregas, preço muito próximo do Ideal; empurra o cliente para o pacote certo); **Isca** (porta de entrada para orçamento restrito, pouca entrega, preço baixo). Fecho do slide: o cliente escolhe entre os pacotes do fotógrafo, não entre ele e o concorrente.
 
 ## 5. Pontos de confronto para a síntese (fatos lado a lado)
 - Eduzz mostra que mentorias de ticket médio R$ 2.035 e lançamentos (Bob Wolfenson: 426 vendas em 5 lançamentos) já foram a maior parte da receita; low ticket (580 vendas a ~R$ 40) foi 5%.
@@ -62,6 +79,6 @@ App que roda com a assinatura de IA que Roberto já tem (Claude ou ChatGPT). Cam
 - Tempo disponível dele: cerca de 1 dia de conteúdo por semana; retratos ocupam o estúdio e as sessões de 1 a 3 h.
 
 ## 6. Perguntas em aberto
-1. Preço e meta de sessões por mês para retratos? (não publicado na página)
+1. Qual será o preço dos retratos de Roberto e a meta de sessões por mês? (a referência acima é de outro fotógrafo; a página de Roberto não publica preço)
 2. Quais replays Roberto quer que sejam estudados com ele?
 3. A mentoria do Roberto e os retratos competem pelo mesmo tempo ou pelo mesmo público?

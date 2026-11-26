@@ -12,7 +12,7 @@ Pedido de Roberto, nas palavras dele em resumo:
 - Formato de mentoria pensado: **2 encontros individuais** (início e fim) + **6 encontros quinzenais em grupo de cerca de 2 h**, ao longo de **3 meses**; várias turmas podem rodar em paralelo.
 - Instagram: chegar a pelo menos **15 mil seguidores** no início de 2027 (hoje 14.562).
 - Quer um ecossistema que ofereça o **grande acervo de conteúdo** já produzido, como origem para publicações.
-- Faz a mentoria do Euriler Jube (sistema Auroq OS; método Pack NDF/Arcane). O módulo Marketing e Vendas está em 0 de 39 aulas. Ver seção 3.1 e o arquivo 09.
+- Faz a mentoria do Euriler Jube (sistema Auroq OS; método Pack NDF/Arcane). O módulo Marketing e Vendas está em 0 de 39 aulas. Ver a seção "Mentoria Arcane e retratos" e o arquivo 09.
 
 ## 2. O que as vendas mostram (Eduzz, 2016–2026)
 Ver 01-eduzz.md.
@@ -39,7 +39,7 @@ Ver 02, 03, 04 e 05.
 - No YouTube, 101 gravações de mentoria, 32 do Clube Fotoweb e 185 outros não públicos.
 - Temas que mais renderam: no Instagram, debate sobre o futuro da fotografia e IA; no YouTube, Olhar/Linguagem/Autoria, Cinema, Mestres.
 
-### 3.1 Mentoria Arcane e retratos (resumo; detalhe em 09-mentoria-arcane-e-retratos)
+### Mentoria Arcane e retratos (resumo; detalhe em 09-mentoria-arcane-e-retratos)
 - Mentoria Arcane: três rotas de venda (Sessão Estratégica por call, R$ 5–80 mil; Lançamento Pago com workshop de R$ 27–67 + pitch; Low Ticket de R$ 67), com a recomendação de escolher uma. Squads prontos no Auroq (funil, conteúdo, anúncios, posicionamento, Mentoring Creator, Course Creator). 36 replays e 41 aulas só em vídeo, sem transcrição: o conteúdo das aulas não foi lido.
 - Retratos: @robertocecato.retratos (8 posts, 87 seguidores, último post 21/08/2026) e robertocecato.com/retratos, com três pacotes (1 h, 2 h, 3 h) e preços não publicados. Roberto vê nos retratos uma fonte de renda que use sua autoridade, consuma menos tempo e aproveite melhor o estúdio; hoje fotografa menos. A síntese deve considerar os dois campos (ensino e retratos).
 
